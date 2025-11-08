@@ -1,0 +1,8 @@
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part 2\Vehicle\bin\Debug\Vehicle.exe.config
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part 2\Vehicle\bin\Debug\Vehicle.exe
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part 2\Vehicle\bin\Debug\Vehicle.pdb
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part 2\Vehicle\obj\Debug\Vehicle.csproj.AssemblyReference.cache
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part 2\Vehicle\obj\Debug\Vehicle.csproj.CoreCompileInputs.cache
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part 2\Vehicle\obj\Debug\Vehicle.exe
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part 2\Vehicle\obj\Debug\Vehicle.pdb
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part 2\Vehicle\obj\Debug\Vehicle.exe.config

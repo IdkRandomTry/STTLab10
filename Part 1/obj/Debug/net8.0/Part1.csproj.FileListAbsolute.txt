@@ -1,0 +1,14 @@
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part1\bin\Debug\net8.0\Part1.exe
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part1\bin\Debug\net8.0\Part1.deps.json
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part1\bin\Debug\net8.0\Part1.runtimeconfig.json
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part1\bin\Debug\net8.0\Part1.dll
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part1\bin\Debug\net8.0\Part1.pdb
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part1\obj\Debug\net8.0\Part1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part1\obj\Debug\net8.0\Part1.AssemblyInfoInputs.cache
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part1\obj\Debug\net8.0\Part1.AssemblyInfo.cs
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part1\obj\Debug\net8.0\Part1.csproj.CoreCompileInputs.cache
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part1\obj\Debug\net8.0\Part1.dll
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part1\obj\Debug\net8.0\refint\Part1.dll
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part1\obj\Debug\net8.0\Part1.pdb
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part1\obj\Debug\net8.0\Part1.genruntimeconfig.cache
+C:\Sidd all in one\CSE is Ez\STT\STTA3\Lab10\Part1\obj\Debug\net8.0\ref\Part1.dll

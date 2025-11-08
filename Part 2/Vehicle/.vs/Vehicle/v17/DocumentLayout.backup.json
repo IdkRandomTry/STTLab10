@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Sidd all in one\\CSE is Ez\\STT\\STTA3\\Lab10\\Part 2\\Vehicle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF61A28-E595-46AF-AC25-BB14B5E30104}|Vehicle.csproj|c:\\sidd all in one\\cse is ez\\stt\\stta3\\lab10\\part 2\\vehicle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BF61A28-E595-46AF-AC25-BB14B5E30104}|Vehicle.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Sidd all in one\\CSE is Ez\\STT\\STTA3\\Lab10\\Part 2\\Vehicle\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Sidd all in one\\CSE is Ez\\STT\\STTA3\\Lab10\\Part 2\\Vehicle\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:16:24.452Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
